@@ -86,12 +86,17 @@ funui-<name>/
 
 ## 7. Registration & Verification Workflow
 
+可通过脚手架一键生成符合组织标准的子包骨架：
+
+```bash
+node scripts/create-package.mjs <short-name> --type=vue   # 或 --type=ts
+```
+
 新增或重构子包后，按顺序完成：
 
-1. 在 `funui-dev` 注册子模块：`git submodule add git@github.com:farfarfun-ui/funui-<name>.git apps/funui-<name>`。
-2. 将新包按依赖顺序加入 `funui-dev/scripts/build.sh` 的检查循环与 `funui-dev/README.md` 子包清单。
-3. 如 `funui-dev` 存在 `funbuild` 构建顺序配置，一并更新。
-4. 在 `funui-dev` 根目录执行门禁：
+1. 在 `funui-dev` 注册子模块：`git submodule add -b main git@github.com:farfarfun-ui/funui-<name>.git apps/funui-<name>`。
+2. 将新包按依赖顺序加入 `funui-dev/scripts/funbuild.toml` 的 `build-order`（`scripts/build.sh` 与 `scripts/check-standard.mjs` 会自动读取此清单），并更新 `funui-dev/README.md`、根 `AGENTS.md` 与 `.agents/project.md`。
+3. 在 `funui-dev` 根目录执行门禁：
 
 ```bash
 bash scripts/build.sh --check-only
