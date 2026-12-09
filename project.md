@@ -16,8 +16,11 @@
 | --- | --- | --- | --- | --- |
 | 1 | `apps/funui-utils` | `@farfarfun-ui/utils` | `tsup` | 通用工具函数与 Vue 3 Composables（原生 TS 模块化源码，保持 168 个运行时符号兼容） |
 | 2 | `apps/funui-storage` | `@farfarfun-ui/storage` | `tsup` | Vue 3 响应式 `localStorage`/`sessionStorage` 插件 |
-| 3 | `apps/funui-table` | `@farfarfun-ui/table` | `vite` + `vue-tsc` | 配置式 Element Plus 表格组件（`PureTable`） |
+| 3 | `apps/funui-table` | `@farfarfun-ui/table` | `vite` + `vue-tsc` | 配置式 Element Plus 表格与工具栏（`PureTable` + `PureTableBar`） |
 | 4 | `apps/funui-dialog` | `@farfarfun-ui/dialog` | `vite` + `vue-tsc` | 命令式弹窗与抽屉（`ReDialog` / `ReDrawer`、`addDialog` / `addDrawer`） |
+| 5 | `apps/funui-directives` | `@farfarfun-ui/directives` | `vite` + `vue-tsc` | 常用 Vue 3 指令（`copy` / `longpress` / `optimize` / `ripple` / `createAuthDirective`） |
+| 6 | `apps/funui-icon` | `@farfarfun-ui/icon` | `vite` + `vue-tsc` | Iconify 离线/在线渲染、`FontIcon`、`useRenderIcon` 与 `IconSelect` |
+| 7 | `apps/funui-crud` | `@farfarfun-ui/crud` | `vite` + `vue-tsc` | 通用 CRUD UI 原语（`ButtonOperation`、`AddOrEditForm`、`DetailData`、`usePublicHooks`） |
 
 ## 工具链基线
 
