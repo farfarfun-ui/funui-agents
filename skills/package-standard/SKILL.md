@@ -75,7 +75,16 @@ funui-<name>/
 3. **收敛测试到 `test/`**：使用 `vitest` + `jsdom` + `@vue/test-utils` 编写最小可验证的核心契约单测；Node 26 jsdom 下若依赖 `localStorage`，在测试里提供内存 `Storage` 替身。
 4. **显式标注导出响应式类型**：对导出的 `ref` / `store` 显式写 `Ref<T>`，避免 `vue-tsc` 报 `TS2742`。
 
-## 6. Registration & Verification Workflow
+## 6. README Documentation Standard
+
+每个子包的 `README.md` 面向使用者编写，必须包含：
+1. 包定位（1~2 句话说明解决什么问题、无业务耦合范围）。
+2. 安装命令（含必要/可选 peer 依赖与样式 CSS 引入方式）。
+3. **核心功能一览**（清晰列出主要组件、Hooks、指令或工具模块）。
+4. **可直接复制的使用示例**（覆盖主流场景与关键 Props/Events/API）。
+5. 开发校验命令（`build` / `typecheck` / `test`）与 License 声明。
+
+## 7. Registration & Verification Workflow
 
 新增或重构子包后，按顺序完成：
 
